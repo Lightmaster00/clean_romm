@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local review list
+to_delete.txt
+
+# Virtual environment
+.venv/
+venv/
+ENV/
