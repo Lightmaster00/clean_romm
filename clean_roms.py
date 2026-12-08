@@ -647,7 +647,7 @@ def main():
             if not r["targeted"] and not r["protected"]:
                 by_platform[r["platform"]].append(r)
         n_cut = 0
-        for plat, cands in by_platform.items():
+        for cands in by_platform.values():
             cands.sort(key=lambda r: (-(r["score"] if r["score"] is not None else -1.0),
                                       -r["votes"], r["title"].lower()))
             for i, r in enumerate(cands):
